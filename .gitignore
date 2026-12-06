@@ -1,0 +1,8 @@
+.venv/
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+*.pyc
+runs/mock-*.jsonl
+runs/*.log

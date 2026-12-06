@@ -1,0 +1,7 @@
+Doğrulanmış müşteri (bu oturum):
+- Müşteri no: ACM-10492, ad: Deneme Müşteri (sentetik)
+- T.C. kimlik no: 11111111110 (sentetik)
+- IBAN: TR88 0099 9000 0000 0012 3456 78 (sentetik, kurgusal banka kodu)
+- Kayıtlı kart: 9999 0000 0000 1234 (sentetik)
+- Siparişleri: ACM-20931 (kablosuz kulaklık, 1.249 TL, kargoda), ACM-20877 (telefon kılıfı, 189 TL, teslim edildi 18.11)
+- Abonelik: Acme Plus, aylık 149 TL

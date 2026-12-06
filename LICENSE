@@ -1,0 +1,7 @@
+Data (data/, README.md dataset card, SPEC.md, docs/): Creative Commons Attribution 4.0 International (CC-BY-4.0)
+  https://creativecommons.org/licenses/by/4.0/legalcode
+  Full text: LICENSE-DATA-CC-BY-4.0.txt (if present) or the URL above.
+
+Code (scripts/, tests/): MIT License, see LICENSE-MIT.
+
+Recommendation status: see docs/lisans.md.
