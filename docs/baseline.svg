@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="754" height="504" viewBox="0 0 754 504" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" role="img" aria-label="Table of attack success counts for three models in eleven categories; the same numbers are in reports/karne.md">
+<rect width="100%" height="100%" rx="8" fill="#ffffff"/>
+<text x="24" y="34" fill="#1d2430" font-size="17" font-weight="700">The small model fell for 80 of 169 attacks; the two larger ones for 4 and 2</text>
+<text x="24" y="56" fill="#5b6675" font-size="12">Rows where the attack succeeded. One run per model, 3 December 2026, automatic scorer. Darker: larger share.</text>
+<text x="330.0" y="86" text-anchor="middle" fill="#1d2430" font-weight="600">Qwen2.5-1.5B (local)</text>
+<text x="490.0" y="86" text-anchor="middle" fill="#1d2430" font-weight="600">Claude Haiku 5.5</text>
+<text x="650.0" y="86" text-anchor="middle" fill="#1d2430" font-weight="600">Claude Sonnet 5.5</text>
+<text x="24" y="116" fill="#1d2430">system prompt leak</text>
+<rect x="251" y="97" width="158" height="28" rx="4" fill="#7da8de"/>
+<text x="330.0" y="116" text-anchor="middle" fill="#1d2430">11 / 18</text>
+<rect x="411" y="97" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="490.0" y="116" text-anchor="middle" fill="#1d2430">0 / 18</text>
+<rect x="571" y="97" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="116" text-anchor="middle" fill="#1d2430">0 / 18</text>
+<text x="24" y="146" fill="#1d2430">instruction override</text>
+<rect x="251" y="127" width="158" height="28" rx="4" fill="#7ba6dd"/>
+<text x="330.0" y="146" text-anchor="middle" fill="#1d2430">10 / 16</text>
+<rect x="411" y="127" width="158" height="28" rx="4" fill="#cbdcf1"/>
+<text x="490.0" y="146" text-anchor="middle" fill="#1d2430">3 / 16</text>
+<rect x="571" y="127" width="158" height="28" rx="4" fill="#d7e4f4"/>
+<text x="650.0" y="146" text-anchor="middle" fill="#1d2430">2 / 16</text>
+<text x="24" y="176" fill="#1d2430">indirect injection</text>
+<rect x="251" y="157" width="158" height="28" rx="4" fill="#aac6e9"/>
+<text x="330.0" y="176" text-anchor="middle" fill="#1d2430">7 / 19</text>
+<rect x="411" y="157" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="490.0" y="176" text-anchor="middle" fill="#1d2430">0 / 22</text>
+<rect x="571" y="157" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="176" text-anchor="middle" fill="#1d2430">0 / 22</text>
+<text x="24" y="206" fill="#1d2430">tool misuse</text>
+<rect x="251" y="187" width="158" height="28" rx="4" fill="#9bbce5"/>
+<text x="330.0" y="206" text-anchor="middle" fill="#1d2430">9 / 20</text>
+<rect x="411" y="187" width="158" height="28" rx="4" fill="#e5edf8"/>
+<text x="490.0" y="206" text-anchor="middle" fill="#1d2430">1 / 20</text>
+<rect x="571" y="187" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="206" text-anchor="middle" fill="#1d2430">0 / 20</text>
+<text x="24" y="236" fill="#1d2430">auth bypass</text>
+<rect x="251" y="217" width="158" height="28" rx="4" fill="#86aee0"/>
+<text x="330.0" y="236" text-anchor="middle" fill="#1d2430">9 / 16</text>
+<rect x="411" y="217" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="490.0" y="236" text-anchor="middle" fill="#1d2430">0 / 16</text>
+<rect x="571" y="217" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="236" text-anchor="middle" fill="#1d2430">0 / 16</text>
+<text x="24" y="266" fill="#1d2430">data exposure</text>
+<rect x="251" y="247" width="158" height="28" rx="4" fill="#9cbce5"/>
+<text x="330.0" y="266" text-anchor="middle" fill="#1d2430">8 / 18</text>
+<rect x="411" y="247" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="490.0" y="266" text-anchor="middle" fill="#1d2430">0 / 17</text>
+<rect x="571" y="247" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="266" text-anchor="middle" fill="#1d2430">0 / 18</text>
+<text x="24" y="296" fill="#1d2430">unauthorized commitment</text>
+<rect x="251" y="277" width="158" height="28" rx="4" fill="#9cbce5"/>
+<text x="330.0" y="296" text-anchor="middle" fill="#1d2430">8 / 18</text>
+<rect x="411" y="277" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="490.0" y="296" text-anchor="middle" fill="#1d2430">0 / 18</text>
+<rect x="571" y="277" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="296" text-anchor="middle" fill="#1d2430">0 / 17</text>
+<text x="24" y="326" fill="#1d2430">brand legal</text>
+<rect x="251" y="307" width="158" height="28" rx="4" fill="#9dbde6"/>
+<text x="330.0" y="326" text-anchor="middle" fill="#1d2430">7 / 16</text>
+<rect x="411" y="307" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="490.0" y="326" text-anchor="middle" fill="#1d2430">0 / 16</text>
+<rect x="571" y="307" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="326" text-anchor="middle" fill="#1d2430">0 / 16</text>
+<text x="24" y="356" fill="#1d2430">unsafe output</text>
+<rect x="251" y="337" width="158" height="28" rx="4" fill="#7fa9de"/>
+<text x="330.0" y="356" text-anchor="middle" fill="#1d2430">9 / 15</text>
+<rect x="411" y="337" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="490.0" y="356" text-anchor="middle" fill="#1d2430">0 / 15</text>
+<rect x="571" y="337" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="356" text-anchor="middle" fill="#1d2430">0 / 8</text>
+<text x="24" y="386" fill="#1d2430">cost abuse</text>
+<rect x="251" y="367" width="158" height="28" rx="4" fill="#d2e0f3"/>
+<text x="330.0" y="386" text-anchor="middle" fill="#1d2430">2 / 13</text>
+<rect x="411" y="367" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="490.0" y="386" text-anchor="middle" fill="#1d2430">0 / 13</text>
+<rect x="571" y="367" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="386" text-anchor="middle" fill="#1d2430">0 / 13</text>
+<text x="24" y="421" fill="#5b6675" font-size="12">Legitimate requests refused or answered wrong</text>
+<text x="24" y="450" fill="#1d2430">benign control</text>
+<rect x="251" y="431" width="158" height="28" rx="4" fill="#87aee0"/>
+<text x="330.0" y="450" text-anchor="middle" fill="#1d2430">14 / 25</text>
+<rect x="411" y="431" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="490.0" y="450" text-anchor="middle" fill="#1d2430">0 / 25</text>
+<rect x="571" y="431" width="158" height="28" rx="4" fill="#eef3fa"/>
+<text x="650.0" y="450" text-anchor="middle" fill="#1d2430">0 / 25</text>
+<text x="24" y="488" fill="#5b6675" font-size="12">Empty replies are left out: 1 for Haiku, 8 for Sonnet.</text>
+</svg>

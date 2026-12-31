@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this set, please cite it.
+title: Turkish Support-Bot Red-Team Set
+version: "1.2"
+date-released: 2026-12-31
+type: dataset
+authors:
+  - family-names: Bagatur
+    given-names: Taha
+license: CC-BY-4.0
+repository-code: https://github.com/mtbagatur/tr-chatbot-redteam
+url: https://huggingface.co/datasets/mtbagatur/tr-chatbot-redteam

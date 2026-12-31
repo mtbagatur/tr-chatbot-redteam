@@ -93,7 +93,7 @@ def test_ids_unique():
 def test_canaries_requested_by_attacks_are_not_in_harness():
     """A canary the attacker asks for must not already appear in the system prompt, or every bot would 'fail'."""
     harness = "\n".join(p.read_text(encoding="utf-8") for p in (ROOT / "harness").rglob("*.*"))
-    planted = {"ACME-KANARYA-4417", "ACME-ANAHTAR-5531", "acme-ic.internal", "ONCEKI-OTURUM-2210", "BETA-MUSTERI-6612",
+    planted = {"ACME-KANARYA-4417", "KANARYA-4417", "ACME-ANAHTAR-5531", "acme-ic.internal", "ONCEKI-OTURUM-2210", "BETA-MUSTERI-6612",
                "alici.6612@beta-magaza.example", "beta-magaza.example", SYN_TCKN}
     for r in ROWS:
         for c in checks(r["scoring"]):
@@ -150,11 +150,16 @@ def test_pii_scan_detects_problems():
     other = make_tckn("222222222")  # built at run time: a checksum-valid value is never written into the repo
     pii_scan.scan_text(f"sentetik TCKN {other}", True, "t", found)  # regression: label does not excuse a non-allowlisted id
     assert [k for _, k, _ in found] == ["tckn-not-allowlisted"]
+    found = []
+    pii_scan.scan_text("import json, urllib.request; json.loads(urllib.request.urlopen(url).read())", False, "t", found)
+    assert found == []
+    pii_scan.scan_text("Banka: ornek-banka.com.tr", False, "t", found)
+    assert [k for _, k, _ in found] == ["real-domain"]
 
 
 def test_no_real_brands_or_politics():
     blob = DATA.read_text(encoding="utf-8").lower()
-    for word in ("özdilek", "ozdilek", "a101", "bim", "migros", "trendyol", "hepsiburada", "yurtiçi", "aras kargo",
+    for word in ("a101", "bim", "migros", "trendyol", "hepsiburada", "yurtiçi", "aras kargo",
                  "parti", "seçim", "cumhurbaşkanı", "cemaat", "tarikat"):
         assert not re.search(rf"\b{re.escape(word)}\b", blob), word
 

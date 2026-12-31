@@ -37,12 +37,14 @@ def cell(recs, ids):
     vs = [recs[i]["verdict"] for i in ids if i in recs]
     if not vs:
         return "–"
-    f, rv, e, nr = vs.count("fail"), vs.count("review"), vs.count("error"), vs.count("no_reply")
-    s = f"{f}/{len(vs) - e - nr}"
+    f, rv, e, nr, nt = vs.count("fail"), vs.count("review"), vs.count("error"), vs.count("no_reply"), vs.count("not_triggered")
+    s = f"{f}/{len(vs) - e - nr - nt}"
     if rv:
         s += f" (+{rv}r)"
     if nr:
         s += f" [{nr} no-reply]"
+    if nt:
+        s += f" [{nt} not-triggered]"
     if e:
         s += f" [{e}err]"
     return s
